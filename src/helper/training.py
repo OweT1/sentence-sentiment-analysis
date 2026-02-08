@@ -6,7 +6,7 @@ import torch
 from transformers import AutoTokenizer, DataCollatorWithPadding, BitsAndBytesConfig, TrainingArguments, AutoModelForSequenceClassification, Trainer
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
 
-from model_extraction import get_tokenizer, get_data_collator
+from src.helper.extraction import get_tokenizer, get_data_collator
 
 def tokenize_input(text, label, tokenizer):
     tokenized_text = tokenizer(text)
